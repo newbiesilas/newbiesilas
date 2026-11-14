@@ -4,7 +4,6 @@
 
 - 🔵 [Flight-Traj-Sim](https://github.com/newbiesilas/Flight-Traj-Sim) — 飞行器质点轨迹仿真器：ISA 大气 + 抛物线极曲线，爬升/巡航/下降三段任务求解。零运行时依赖，含 CLI、网页版与 Windows 桌面版。
 - 📘 [obsidian-math-publish](https://github.com/newbiesilas/obsidian-math-publish) — 把 Obsidian 双链与 LaTeX 公式整理成能在 GitHub 正常渲染的 Markdown。
-- 🧮 [cmc-calculus-prep-guide](https://github.com/newbiesilas/cmc-calculus-prep-guide) — 全国大学生数学竞赛（非数学类）备考指南：183 题考点地图与解题方法论。
 
 ---
 
