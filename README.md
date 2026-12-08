@@ -1,7 +1,5 @@
 <img src="https://cdn.jsdelivr.net/gh/newbiesilas/newbiesilas@main/assets/banner.png" alt="Hi! I'm Silas." width="100%"/>
 
-<img src="https://cdn.jsdelivr.net/gh/newbiesilas/newbiesilas@main/assets/banner.png" alt="Hi! I'm Silas." width="100%"/>
-
 ### 📌 置顶 / Featured
 
 <table>
@@ -9,7 +7,7 @@
 <td width="68%" valign="top">
 
 **[sw-cad-automation](https://github.com/newbiesilas/sw-cad-automation)** — AI 工作流 CAD 自动化 skill
-<span>　![stars](https://img.shields.io/github/stars/newbiesilas/sw-cad-automation?style=flat-square&color=E3B341&label=%E2%98%85) ![CI](https://img.shields.io/github/actions/workflow/status/newbiesilas/sw-cad-automation/ci.yml?style=flat-square&label=CI) ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)</span>
+<span>&nbsp;![stars](https://img.shields.io/github/stars/newbiesilas/sw-cad-automation?style=flat-square&color=E3B341&label=%E2%98%85) ![CI](https://img.shields.io/github/actions/workflow/status/newbiesilas/sw-cad-automation/ci.yml?style=flat-square&label=CI) ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)</span>
 
 > 工程图（照片 / PDF / 结构化 JSON）→ 视图·尺寸·公差·孔位·特征识别 → 缺失参数提示与合理假设 →
 > **SolidWorks 参数化建模**（命名驱动尺寸，可编辑）→ 多视图**联动工程图** → **AutoCAD 出图** →
@@ -31,7 +29,7 @@
 
 ## My Works
 
-- 🛠️ [sw-cad-automation](https://github.com/newbiesilas/sw-cad-automation) — **AI 工作流 CAD 自动化 skill**：工程图（照片/PDF/JSON）→ 视图·尺寸·公差·孔位·特征识别 → 缺失参数提示与合理假设 → SolidWorks 参数化建模（命名驱动尺寸、可编辑）→ 多视图联动工程图 → AutoCAD 出图 → 包围盒/孔位/尺寸回读一致性校验 → `report.json`/`summary.md`（特征树、参数、校验、失败原因）。Python + COM，含 26 项离线测试与 CI。
+- 🛠️ [sw-cad-automation](https://github.com/newbiesilas/sw-cad-automation) — **AI 工作流 CAD 自动化 skill**：工程图 → 视图·尺寸·公差·孔位·特征识别 → 缺失参数提示/合理假设 → SolidWorks 参数化建模（命名驱动尺寸）→ 多视图联动工程图 → AutoCAD 出图 → 一致性校验 → 报告。Python + COM，26 项离线测试 + CI。
 - 🔵 [Flight-Traj-Sim](https://github.com/newbiesilas/Flight-Traj-Sim) — 飞行器质点轨迹仿真器：ISA 大气 + 抛物线极曲线，爬升/巡航/下降三段任务求解。零运行时依赖，含 CLI、网页版与 Windows 桌面版。
 - 📘 [obsidian-math-publish](https://github.com/newbiesilas/obsidian-math-publish) — 把 Obsidian 双链与 LaTeX 公式整理成能在 GitHub 正常渲染的 Markdown。
 
