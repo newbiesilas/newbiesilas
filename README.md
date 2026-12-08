@@ -1,25 +1,5 @@
 <img src="https://cdn.jsdelivr.net/gh/newbiesilas/newbiesilas@main/assets/banner.png" alt="Hi! I'm Silas." width="100%"/>
 
-### 📌 置顶 / Featured
-
-<table>
-<tr>
-<td width="68%" valign="top">
-
-**[sw-cad-automation](https://github.com/newbiesilas/sw-cad-automation)** — AI 工作流 CAD 自动化 skill
-<span>&nbsp;![stars](https://img.shields.io/github/stars/newbiesilas/sw-cad-automation?style=flat-square&color=E3B341&label=%E2%98%85) ![CI](https://img.shields.io/github/actions/workflow/status/newbiesilas/sw-cad-automation/ci.yml?style=flat-square&label=CI) ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)</span>
-
-> 工程图（照片 / PDF / 结构化 JSON）→ 视图·尺寸·公差·孔位·特征识别 → 缺失参数提示与合理假设 →
-> **SolidWorks 参数化建模**（命名驱动尺寸，可编辑）→ 多视图**联动工程图** → **AutoCAD 出图** →
-> 包围盒 / 孔位 / 尺寸回读**一致性校验** → `report.json` + `summary.md`（特征树 · 参数 · 校验 · 失败原因）。
-> 全程无人值守（含 SolidWorks 模态弹窗自动关闭），内置拨叉端到端示例与 26 项离线测试 + CI。
-
-</td>
-<td width="32%" align="center" valign="middle">
-
-**🔧 SolidWorks** · **📐 AutoCAD**<br/>
-图纸 → 参数化模型<br/><br/>
-[**查看源码 →**](https://github.com/newbiesilas/sw-cad-automation)
 
 </td>
 </tr>
